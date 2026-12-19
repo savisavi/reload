@@ -12,10 +12,13 @@
     "build:debug": "node scripts/build.mjs --debug",
     "start": "node server/index.js",
     "dev": "node scripts/build.mjs && node server/index.js",
-    "i18n:extract": "node scripts/i18n-extract.mjs"
+    "i18n:extract": "node scripts/i18n-extract.mjs",
+    "playtest": "node scripts/build.mjs --debug && node tools/playtest/all.cjs"
   },
   "devDependencies": {
+    "@napi-rs/canvas": "^1.2.1",
     "acorn": "^8.14.0",
-    "acorn-walk": "^8.3.4"
+    "acorn-walk": "^8.3.4",
+    "jsdom": "^31.3.0"
   }
 }
