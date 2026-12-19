@@ -7693,6 +7693,276 @@
   "uk": "скриня) · утримання — подробиці й екіпірування · перетягування — у потрібний слот",
   "src": "15-loadout2.js"
  },
+ "Аргус выпускает дронов": {
+  "en": "Argus releases drones",
+  "uk": "Аргус випускає дронів",
+  "src": "36-bosses.js"
+ },
+ "Аргус контролирует шлюз серверной": {
+  "en": "Argus controls the server room airlock",
+  "uk": "Аргус контролює шлюз серверної",
+  "src": "36-bosses.js"
+ },
+ "Аргус стреляет издалека и выпускает дронов. Сначала убирайте дронов, потом стража": {
+  "en": "Argus shoots from afar and releases drones. Take out the drones first, then the guardian",
+  "uk": "Аргус стріляє здалеку й випускає дронів. Спершу прибирайте дронів, потім вартового",
+  "src": "37-goals.js"
+ },
+ "Аргус, страж серверной": {
+  "en": "Argus, Server Room Guardian",
+  "uk": "Аргус, вартовий серверної",
+  "src": "36-bosses.js"
+ },
+ "БОСС ПОВЕРЖЕН": {
+  "en": "BOSS DEFEATED",
+  "uk": "БОСА ПОДОЛАНО",
+  "src": "36-bosses.js"
+ },
+ "Банда Шрама перекрыла проход вниз": {
+  "en": "Scar's gang has blocked the way down",
+  "uk": "Банда Шрама перекрила прохід униз",
+  "src": "36-bosses.js"
+ },
+ "Боевой пёс корпорации охраняет люк": {
+  "en": "The corporation's war dog guards the hatch",
+  "uk": "Бойовий пес корпорації охороняє люк",
+  "src": "36-bosses.js"
+ },
+ "Главарь Шрам": {
+  "en": "Boss Scar",
+  "uk": "Ватажок Шрам",
+  "src": "36-bosses.js"
+ },
+ "Глубины не закончились: ниже лежат бесконечные сектора. Рейтинг считает рекорд глубины — продолжайте, если хочется": {
+  "en": "The depths go on: endless sectors lie below. The leaderboard counts your depth record, so keep going if you like",
+  "uk": "Глибини не скінчилися: нижче лежать нескінченні сектори. Рейтинг рахує рекорд глибини — продовжуйте, якщо хочеться",
+  "src": "36-bosses.js"
+ },
+ "Доберитесь до этажа 10 и остановите Мать-Фабрику": {
+  "en": "Reach floor 10 and stop the Mother Factory",
+  "uk": "Дістаньтеся 10-го поверху й зупиніть Матір-Фабрику",
+  "src": "37-goals.js"
+ },
+ "Игра пройдена. Рекорд глубины": {
+  "en": "Game complete. Depth record",
+  "uk": "Гру пройдено. Рекорд глибини",
+  "src": "37-goals.js"
+ },
+ "Из тьмы выбегают крысы": {
+  "en": "Rats pour out of the dark",
+  "uk": "З темряви вибігають щури",
+  "src": "36-bosses.js"
+ },
+ "Кнопка «Убежище» внизу: улучшения строятся из компонентов, которые наёмник выносит из рейдов": {
+  "en": "Tap Shelter at the bottom: upgrades are built from components your merc brings back from raids",
+  "uk": "Кнопка «Сховище» внизу: покращення будуються з компонентів, які найманець виносить із рейдів",
+  "src": "37-goals.js"
+ },
+ "Крысиный король": {
+  "en": "Rat King",
+  "uk": "Щурячий король",
+  "src": "36-bosses.js"
+ },
+ "Крысиный король сторожит спуск": {
+  "en": "The Rat King guards the way down",
+  "uk": "Щурячий король стереже спуск",
+  "src": "36-bosses.js"
+ },
+ "Мать-Фабрика": {
+  "en": "Mother Factory",
+  "uk": "Мати-Фабрика",
+  "src": "36-bosses.js"
+ },
+ "Мать-Фабрика остановлена. Конвейер, который перезагружал тела наёмников, замолчал, и город впервые за долгое время спит без гула сервера под землёй": {
+  "en": "The Mother Factory is down. The line that kept reloading mercenary bodies has gone silent, and for the first time in ages the city sleeps without the hum of servers underground",
+  "uk": "Матір-Фабрику зупинено. Конвеєр, що перезавантажував тіла найманців, замовк, і місто вперше за довгий час спить без гулу серверів під землею",
+  "src": "36-bosses.js"
+ },
+ "Мать-Фабрика собирает новых солдат": {
+  "en": "The Mother Factory assembles new soldiers",
+  "uk": "Мати-Фабрика збирає нових солдатів",
+  "src": "36-bosses.js"
+ },
+ "Мать-Фабрика: она перезагружает тела. Это конец пути": {
+  "en": "The Mother Factory: it reloads bodies. This is the end of the road",
+  "uk": "Мати-Фабрика: вона перезавантажує тіла. Це кінець шляху",
+  "src": "36-bosses.js"
+ },
+ "Нажмите «Сборы в рейд». Наёмник сам исследует этаж, дерётся и собирает добычу. Дойдите до зелёной стрелки эвакуации — добыча попадёт в ящик": {
+  "en": "Tap Gear up for raid. The merc explores the floor, fights and gathers loot on their own. Reach the green evac arrow and the loot goes to your crate",
+  "uk": "Натисніть «Збори в рейд». Найманець сам досліджує поверх, б'ється й збирає здобич. Дійдіть до зеленої стрілки евакуації — здобич потрапить у скриню",
+  "src": "37-goals.js"
+ },
+ "Ниже ядра лежат Киберснег, Биолаборатория, Технопустыня, Туманные сектора и Цеха. В конце Цехов — Мать-Фабрика": {
+  "en": "Below the core lie Cyber Snow, the Biolab, the Tech Desert, the Fog Sectors and the Workshops. The Mother Factory waits at the end of the Workshops",
+  "uk": "Нижче ядра лежать Кіберсніг, Біолабораторія, Технопустеля, Туманні сектори й Цехи. Наприкінці Цехів — Мати-Фабрика",
+  "src": "37-goals.js"
+ },
+ "Нужен наёмник уровня 9 и выше. Новые зоны открываются как точки старта рейда": {
+  "en": "You need a merc of level 9 or higher. New zones unlock as raid starting points",
+  "uk": "Потрібен найманець 9-го рівня й вище. Нові зони відкриваються як точки старту рейду",
+  "src": "37-goals.js"
+ },
+ "Остановите Цербера на Улицах": {
+  "en": "Stop Cerberus in the Streets",
+  "uk": "Зупиніть Цербера на Вулицях",
+  "src": "37-goals.js"
+ },
+ "Отключите Аргуса в Серверной": {
+  "en": "Shut down Argus in the Server Room",
+  "uk": "Вимкніть Аргуса в Серверній",
+  "src": "37-goals.js"
+ },
+ "ПОБЕДА": {
+  "en": "VICTORY",
+  "uk": "ПЕРЕМОГА",
+  "src": "36-bosses.js"
+ },
+ "ПОБЕДА! Эвакуируйтесь, чтобы увидеть итоги": {
+  "en": "VICTORY! Evacuate to see the results",
+  "uk": "ПЕРЕМОГА! Евакуюйтеся, щоб побачити підсумки",
+  "src": "36-bosses.js"
+ },
+ "Победите Крысиного короля в Канализации": {
+  "en": "Defeat the Rat King in the Sewers",
+  "uk": "Переможіть Щурячого короля в Каналізації",
+  "src": "37-goals.js"
+ },
+ "Победите Сисадмина Ноль у ядра": {
+  "en": "Defeat Sysadmin Zero at the core",
+  "uk": "Переможіть Сисадміна Нуль біля ядра",
+  "src": "37-goals.js"
+ },
+ "Последний удар нанёс": {
+  "en": "The final blow was struck by",
+  "uk": "Останній удар завдав",
+  "src": "36-bosses.js"
+ },
+ "Постройте улучшение в убежище": {
+  "en": "Build an upgrade in the shelter",
+  "uk": "Збудуйте покращення в сховищі",
+  "src": "37-goals.js"
+ },
+ "Разгоните банду Шрама в Подворотнях": {
+  "en": "Break up Scar's gang in the Alleys",
+  "uk": "Розженіть банду Шрама в Підворіттях",
+  "src": "37-goals.js"
+ },
+ "Сисадмин Ноль": {
+  "en": "Sysadmin Zero",
+  "uk": "Сисадмін Нуль",
+  "src": "36-bosses.js"
+ },
+ "Сисадмин Ноль держит последний шлюз ядра": {
+  "en": "Sysadmin Zero holds the last airlock of the core",
+  "uk": "Сисадмін Нуль тримає останній шлюз ядра",
+  "src": "36-bosses.js"
+ },
+ "Сисадмин вызывает охрану": {
+  "en": "The Sysadmin calls security",
+  "uk": "Сисадмін викликає охорону",
+  "src": "36-bosses.js"
+ },
+ "Справа переключите цель наёмника на «ГЛУБЖЕ»: он пойдёт к спуску, а спуск сторожит босс. Аптечки наёмник сам не пьёт — жмите кнопку аптечки внизу, когда": {
+  "en": "On the right, switch the merc's goal to DEEPER: they will head for the way down, which a boss guards. The merc never uses medkits on their own, so tap the medkit button at the bottom when",
+  "uk": "Праворуч перемкніть ціль найманця на «ГЛИБШЕ»: він піде до спуску, а спуск стереже бос. Аптечки найманець сам не п'є — тисніть кнопку аптечки внизу, коли",
+  "src": "37-goals.js"
+ },
+ "Спуск закрыт, пока босс жив": {
+  "en": "The way down is closed while the boss lives",
+  "uk": "Спуск закритий, поки бос живий",
+  "src": "36-bosses.js"
+ },
+ "Спуск запечатан: сначала победите босса": {
+  "en": "The way down is sealed: defeat the boss first",
+  "uk": "Спуск запечатано: спершу переможіть боса",
+  "src": "36-bosses.js"
+ },
+ "Сходите в первый рейд и вернитесь с добычей": {
+  "en": "Go on your first raid and come back with loot",
+  "uk": "Сходіть у перший рейд і поверніться зі здобиччю",
+  "src": "37-goals.js"
+ },
+ "ЦЕЛИ": {
+  "en": "GOALS",
+  "uk": "ЦІЛІ",
+  "src": "37-goals.js"
+ },
+ "ЦЕЛЬ": {
+  "en": "GOAL",
+  "uk": "ЦІЛЬ",
+  "src": "37-goals.js"
+ },
+ "ЦЕЛЬ ВЫПОЛНЕНА": {
+  "en": "GOAL COMPLETE",
+  "uk": "ЦІЛЬ ВИКОНАНО",
+  "src": "37-goals.js"
+ },
+ "Цель выполнена": {
+  "en": "Goal complete",
+  "uk": "Ціль виконано",
+  "src": "37-goals.js"
+ },
+ "Цербер К-9": {
+  "en": "Cerberus K-9",
+  "uk": "Цербер К-9",
+  "src": "36-bosses.js"
+ },
+ "Цербер очень быстрый. Броня и уклонение важнее урона": {
+  "en": "Cerberus is very fast. Armor and dodge matter more than damage",
+  "uk": "Цербер дуже швидкий. Броня й ухилення важливіші за шкоду",
+  "src": "37-goals.js"
+ },
+ "Шрам ходит с охраной. Возьмите больше аптечек и гранату: граната бьёт по группе": {
+  "en": "Scar travels with guards. Bring extra medkits and a grenade: grenades hit the whole group",
+  "uk": "Шрам ходить з охороною. Візьміть більше аптечок і гранату: граната б'є по групі",
+  "src": "37-goals.js"
+ },
+ "ЯРОСТЬ": {
+  "en": "RAGE",
+  "uk": "ЛЮТЬ",
+  "src": "36-bosses.js"
+ },
+ "боссов повержено": {
+  "en": "bosses defeated",
+  "uk": "босів подолано",
+  "src": "36-bosses.js"
+ },
+ "в ярости!": {
+  "en": "is enraged!",
+  "uk": "у люті!",
+  "src": "36-bosses.js"
+ },
+ "глубже бесконечные сектора": {
+  "en": "endless sectors lie deeper",
+  "uk": "глибше нескінченні сектори",
+  "src": "37-goals.js"
+ },
+ "мало": {
+  "en": "is low",
+  "uk": "мало",
+  "src": "36-bosses.js"
+ },
+ "наёмник": {
+  "en": "the merc",
+  "uk": "найманець",
+  "src": "36-bosses.js"
+ },
+ "наёмников погибло": {
+  "en": "mercs fallen",
+  "uk": "найманців загинуло",
+  "src": "36-bosses.js"
+ },
+ "повержен — спуск открыт": {
+  "en": "is defeated: the way down is open",
+  "uk": "подоланий — спуск відкрито",
+  "src": "36-bosses.js"
+ },
+ "нажмите аптечку внизу (клавиша": {
+  "en": "tap the medkit at the bottom (key",
+  "uk": "натисніть аптечку внизу (клавіша",
+  "src": "37-goals.js"
+ },
  "_unused": {
   "Арк": {
    "en": "Arc",
