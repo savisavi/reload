@@ -211,7 +211,7 @@ function endRaid(success){
   ST.raids++;ST.buff=null;recalc(P);ST.shopSeed=rseed();ST.shopBought=[];P.cds=[0,0];
   enterBase();
   const head=success?'<h2 class="rhead ok">РЕЙД ЗАВЕРШЁН УСПЕШНО</h2>':'<h2 class="rhead bad">РЕЙД ПРОВАЛЕН</h2>';
-  if(!success&&HARDCORE){ST.raids++;ST.recSeed=rseed();ST.recTaken=[];saveGame();return deathScreen()}
+  if(!success&&HARDCORE){ST.recSeed=rseed();ST.recTaken=[];saveGame();return deathScreen()}
   const nItems=trophy.items.length,nMats=Object.values(trophy.mats).reduce((a,b)=>a+b,0),ups=P.lvl-trophy.lv0;
   let val=0;for(const m in trophy.mats)val+=MATS[m].price*trophy.mats[m];for(const it of trophy.items)val+=sellPrice(it);
   const stat=(n,l,c='')=>`<div class="rstat ${c}"><b>${n}</b><small>${l}</small></div>`;

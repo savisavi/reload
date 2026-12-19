@@ -282,7 +282,7 @@ function hazardsTick(moved,dir,mode){
   if(G.biome==='fog')s=Math.min(s,2+Math.floor(((P.attr&&P.attr.per)||5)/4));if(P.hsts&&P.hsts.blind>0)s=Math.min(s,2);P.st.sight=s;try{_fov()}finally{P.st.sight=keep}}}
 // place traps on every new floor
 {const _nf=newFloor;newFloor=function(){_nf();G.heroLock=0;G.p.hsts={};placeTraps();G._hp0=[G.p.x,G.p.y];G.atmo=[];
-  if(DEEP_BASE[G.biome])setTimeout(()=>log({frost:'Киберснег: лёд скользкий — ловкость помогает удержаться',biolab:'Биолаборатория: джунгли и споры',desert:'Технопустыня: песок вязнет под ногами',fog:'Туманные сектора: видно на пару шагов — ближний бой решает',factory:'Производственные цеха: конвейеры двигают всех'}[G.biome],'#9ad8ff'),600)}}
+  if(DEEP_BASE[G.biome]){const b0=G.biome;setTimeout(()=>G&&log({frost:'Киберснег: лёд скользкий — ловкость помогает удержаться',biolab:'Биолаборатория: джунгли и споры',desert:'Технопустыня: песок вязнет под ногами',fog:'Туманные сектора: видно на пару шагов — ближний бой решает',factory:'Производственные цеха: конвейеры двигают всех'}[b0],'#9ad8ff'),600)}}}
 // ---------- drawing: traps (under actors) & atmosphere (on top) ----------
 {const _dd=decalsDraw;decalsDraw=function(){_dd();if(!G||!G.traps||MODE!=='raid')return;const W=G.M.W,turn=G.wt||0,now=performance.now()/1000;
   for(const tr of G.traps){const d=tr.def,k=d.kind,col=TR_COL[d.el]||'#fff';if(HIDDEN.has(k)&&!tr.known)continue;
